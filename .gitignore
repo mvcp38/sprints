@@ -1,0 +1,16 @@
+# Abhängigkeiten und Build-Ausgaben
+node_modules/
+dist/
+build/
+
+# Protokolle und temporäre Dateien
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor und lokale Umgebung
+.vscode/
+.idea/
+.env
+.env.local

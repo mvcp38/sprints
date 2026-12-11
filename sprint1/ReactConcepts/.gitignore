@@ -1,0 +1,7 @@
+# Abhängigkeiten und Build-Ausgaben
+node_modules/
+dist/
+
+# Protokolle und lokale Umgebung
+*.log
+.env.local
